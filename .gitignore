@@ -1,0 +1,23 @@
+# personal settings and everything generated
+config.toml
+.env
+data/
+out/
+campaigns/scan_*.md
+campaigns/scan_*.json
+# large or non-redistributable binaries (setup.ps1 / first run fetches them)
+fonts/*.ttf
+clipper/models/person_yolox*.onnx
+assets/sfx/
+assets/music/
+assets/overlays/
+*.mp4
+*.m4a
+*.mp3
+*.webm
+*.part
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/

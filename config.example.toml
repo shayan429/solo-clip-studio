@@ -1,0 +1,47 @@
+# Copy to config.toml (git-ignored) and fill in. Claude reads this file at the start of every session.
+
+[owner]
+name = "Your name"                 # how Claude addresses you
+reply_language = "English"
+timezone = "Asia/Karachi"           # posting slots below are in this zone
+
+[youtube]
+channel_name = "Your Shorts channel"
+channel_id = "UCxxxxxxxxxxxxxxxxxxxxxx"     # Studio URL: studio.youtube.com/channel/<this>
+studio_upload_url = "https://studio.youtube.com/channel/UCxxxxxxxxxxxxxxxxxxxxxx/videos/upload?d=ud"
+niche = "GTA 6 streamer moments"
+# US peak hours in your time zone. At least 45 minutes between two posts on the channel.
+posting_slots = ["23:00", "02:00", "06:00"]
+posts_per_day = 4
+always_public = true                # publish straight to Public (no schedule) unless you say otherwise
+
+[campaigns]
+platform = "youtube"
+niche_words = ["gta", "grand theft auto"]
+min_budget_left = 1000              # skip campaigns with less money left
+allow_pools = false                 # pools split a fixed sum between every clipper; usually not worth it
+# Standing permission for Claude to press "Join Campaign" on campaigns that pass every check in docs/CONTENT_REWARDS.md.
+# false = Claude asks you first.
+auto_join = false
+content_rewards_profile = "your-cr-handle"
+
+# Streamers to watch live. cam = webcam box on a 1920x1080 frame (measure once, or use --cam auto and check).
+[[streamers]]
+name = "kaicenat"
+url = "https://www.twitch.tv/kaicenat"
+cam = "393:220:0:432"
+game_x = 1060
+
+[[streamers]]
+name = "xqc"
+url = "https://www.twitch.tv/xqc"
+cam = "364:288:0:467"
+
+[[streamers]]
+name = "speed"
+url = "https://www.youtube.com/@IShowSpeed/streams"
+cam = "376:236:10:463"
+
+[disk]
+out_dir = "out"                     # recordings, moments, renders (git-ignored)
+min_free_gb = 6                     # below this: prune moments and stop the least useful recorder
